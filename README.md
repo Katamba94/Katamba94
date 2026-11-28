@@ -3,7 +3,7 @@
 **Postdoctoral Researcher, Politecnico di Bari (Department of Mechanics, Mathematics and Management)**
 PhD in Aerospace Engineering and Sciences (2025) · Founder & CEO, Texintelligence
 
-[Website](https://www.dany-katamba.com) · Bari, Italy
+[Website](https://www.dany-katamba.com) · [LinkedIn](https://www.linkedin.com/in/dany-katamba-mpoyi-555531188) · [ORCID](https://orcid.org/0000-0002-0216-7571) · Bari, Italy
 
 ---
 
@@ -32,4 +32,4 @@ Peer-reviewed journal articles on acoustic emission, vibration analysis, deep le
 
 ### Contact
 
-Open to research collaborations in SHM, NDT, prognostics and computational mechanics. The best way to reach me is through my [website](https://www.dany-katamba.com).
+Open to research collaborations in SHM, NDT, prognostics and computational mechanics. Reach me through my [website](https://www.dany-katamba.com) or on [LinkedIn](https://www.linkedin.com/in/dany-katamba-mpoyi-555531188).
