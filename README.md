@@ -26,9 +26,17 @@ I work at the interface of **experimental mechanics, signal processing and machi
 
 Python (NumPy, SciPy, pandas, scikit-learn, PyTorch) · MATLAB · Abaqus · finite-element and signal-processing methods
 
-### Publications
+### Selected publications
 
-Peer-reviewed journal articles on acoustic emission, vibration analysis, deep learning and structural health monitoring (2021–2026). The full list is on my [personal page](https://www.dany-katamba.com).
+- **Cutting tool wear condition monitoring in milling using deep learning and data fusion.** *Applied Sciences*, 2026. [doi:10.3390/app16126063](https://doi.org/10.3390/app16126063)
+- **Intelligent monitoring of bolt loosening in industrial customized vehicles using vibration analysis and deep learning.** *Measurement Science and Technology*, 2025. [doi:10.1088/1361-6501/adf98e](https://doi.org/10.1088/1361-6501/adf98e)
+- **Deep autoencoder framework for classifying damage mechanisms in repaired CFRP.** *Applied Sciences*, 2025. [doi:10.3390/app15031209](https://doi.org/10.3390/app15031209)
+- **Enhancing the acoustic emission technique using fuzzy artificial bee colony-based deep learning for characterizing selective laser melted AlSi10Mg specimens.** *International Journal of Damage Mechanics*, 2024. [doi:10.1177/10567895241247325](https://doi.org/10.1177/10567895241247325)
+- **Wear monitoring based on vibration measurement during machining: an application of FDM and EMD.** *Measurement: Sensors*, 2024. [doi:10.1016/j.measen.2024.101051](https://doi.org/10.1016/j.measen.2024.101051)
+- **Acoustic emission and deep learning for the classification of the mechanical behavior of AlSi10Mg AM-SLM specimens.** *Applied Sciences*, 2022. [doi:10.3390/app13010189](https://doi.org/10.3390/app13010189)
+- **Sensor-based mobile robot for harsh environments: functionalities, energy consumption analysis and characterisation.** *Acta IMEKO*, 2021. [doi:10.21014/acta_imeko.v10i2.907](https://doi.org/10.21014/acta_imeko.v10i2.907)
+
+Full and up-to-date list: [ORCID](https://orcid.org/0000-0002-0216-7571).
 
 ### Contact
 
