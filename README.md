@@ -1,9 +1,9 @@
 # Dany Katamba Mpoyi
 
 **Postdoctoral Researcher, Politecnico di Bari (Department of Mechanics, Mathematics and Management)**
-PhD in Aerospace Engineering and Sciences (2025) · Founder & CEO, Texintelligence
+PhD in Aerospace Engineering and Sciences (2025) · Founder & CEO, [Texintelligence](https://www.texintelligence.com)
 
-[Website](https://www.dany-katamba.com) · [LinkedIn](https://www.linkedin.com/in/dany-katamba-mpoyi-555531188) · [ORCID](https://orcid.org/0000-0002-0216-7571) · Bari, Italy
+[Personal page](https://www.dany-katamba.com) · [Texintelligence](https://www.texintelligence.com) · [LinkedIn](https://www.linkedin.com/in/dany-katamba-mpoyi-555531188) · [ORCID](https://orcid.org/0000-0002-0216-7571) · Bari, Italy
 
 ---
 
@@ -28,8 +28,8 @@ Python (NumPy, SciPy, pandas, scikit-learn, PyTorch) · MATLAB · Abaqus · fini
 
 ### Publications
 
-Peer-reviewed journal articles on acoustic emission, vibration analysis, deep learning and structural health monitoring (2021–2026). The full list is on my [website](https://www.dany-katamba.com).
+Peer-reviewed journal articles on acoustic emission, vibration analysis, deep learning and structural health monitoring (2021–2026). The full list is on my [personal page](https://www.dany-katamba.com).
 
 ### Contact
 
-Open to research collaborations in SHM, NDT, prognostics and computational mechanics. Reach me through my [website](https://www.dany-katamba.com) or on [LinkedIn](https://www.linkedin.com/in/dany-katamba-mpoyi-555531188).
+Open to research collaborations in SHM, NDT, prognostics and computational mechanics. Reach me through my [personal page](https://www.dany-katamba.com) or on [LinkedIn](https://www.linkedin.com/in/dany-katamba-mpoyi-555531188).
