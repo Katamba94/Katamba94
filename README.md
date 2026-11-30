@@ -15,6 +15,7 @@ I work at the interface of **experimental mechanics, signal processing and machi
 - **Structural health monitoring and prognostics:** remaining-life and wear estimation with physically constrained models and uncertainty quantification
 - **Computational mechanics:** finite-element analysis, structural optimisation, and dynamics of soft and biological materials
 - **AI for engineering:** deep learning on vibration and acoustic-emission signals, hybrid physics–data models
+- **Vehicle structures and FE surrogates (I-MOBI project):** finite-element analysis of a lightweight-vehicle chassis and spot-welded engine supports in Abaqus, CAD redesign for simulation, graph-neural-network surrogates of finite-element fields, and validation against strain-gauge and DIC bench tests
 
 ### Selected open-source work
 
