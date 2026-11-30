@@ -23,6 +23,12 @@ I work at the interface of **experimental mechanics, signal processing and machi
 |---|---|
 | [hwr-tool-wear](https://github.com/Katamba94/hwr-tool-wear) | Hybrid wear-rate model with conformal prediction intervals for monotone milling tool-wear estimation (NASA Ames milling data). Reproduces every result of the associated paper. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24443410.svg)](https://doi.org/10.5281/zenodo.24443410) |
 
+### Teaching
+
+| Course | Content |
+|---|---|
+| [ai-acoustic-emission-course](https://github.com/Katamba94/ai-acoustic-emission-course) | *Introduction to Artificial Intelligence for Acoustic Emission-Based Mechanical Systems Monitoring*, a module of the MSc course *Opto-Acoustic Techniques for Dimensional Monitoring and Process Assessment* (Politecnico di Bari, 2026/27): AE fundamentals, FFT and CWT, CNN classification and k-means clustering, with slides and MATLAB labs free to download |
+
 ### Tools
 
 Python (NumPy, SciPy, pandas, scikit-learn, PyTorch) · MATLAB · Abaqus · finite-element and signal-processing methods
