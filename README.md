@@ -17,6 +17,28 @@ I work at the interface of **experimental mechanics, signal processing and machi
 - **AI for engineering:** deep learning on vibration and acoustic-emission signals, hybrid physics–data models
 - **Vehicle structures and FE surrogates (I-MOBI project):** finite-element analysis of a lightweight-vehicle chassis and spot-welded engine supports in Abaqus, CAD redesign for simulation, graph-neural-network surrogates of finite-element fields, and validation against strain-gauge and DIC bench tests
 
+### Ongoing projects
+
+**Research**
+
+| Project | Focus |
+|---|---|
+| AE and deep learning for additively manufactured metals | Deformation-stage monitoring of SLM AlSi10Mg from acoustic emission: physics-guided learning, generative data augmentation and leakage-aware validation |
+| Damage mechanisms in bonded CFRP joints | Identifying damage modes in repaired and joggled-lap CFRP joints from acoustic emission with autoencoders, clustering and state-based models |
+| Bolt-loosening detection on industrial vehicles | Vibration-based monitoring with transmissibility features and leakage-aware evaluation across operating conditions |
+| Shear behaviour of AA5754 aluminium (I-MOBI) | Acoustic-emission monitoring of ASTM B831 shear tests on aluminium sheet |
+| Lightweight-vehicle chassis (I-MOBI) | Finite-element analysis of the chassis and engine supports, graph-neural-network surrogates of Abaqus fields, validation against DIC bench tests |
+| Tool-wear prognostics | Hybrid wear-rate model with conformal prediction intervals for milling (code: [hwr-tool-wear](https://github.com/Katamba94/hwr-tool-wear)) |
+| Ultrasound mechanics of tumour cells | Fluid-coupled viscoelastic finite-element model of tumour cells under ultrasound excitation: resonance frequencies and stiffness identification |
+
+**Engineering and entrepreneurship ([Texintelligence](https://www.texintelligence.com))**
+
+| Project | Focus |
+|---|---|
+| Smart Maintenance Hub | Predictive-maintenance web application (prototype) |
+| TexCare | Computerised maintenance-management system, CMMS (prototype) |
+| TeXAlert | Flood early-warning and response system for Kinshasa, with an agricultural pilot in Kwilu |
+
 ### Selected open-source work
 
 | Repository | What it does |
