@@ -49,7 +49,7 @@ I work at the interface of **experimental mechanics, signal processing and machi
 
 | Course | Content |
 |---|---|
-| [ai-acoustic-emission-course](https://github.com/Katamba94/ai-acoustic-emission-course) | *Introduction to Artificial Intelligence for Acoustic Emission-Based Mechanical Systems Monitoring*, a module of the MSc course *Opto-Acoustic Techniques for Dimensional Monitoring and Process Assessment* (Politecnico di Bari, 2026/27): AE fundamentals, FFT and CWT, CNN classification and k-means clustering, with slides and MATLAB labs free to download |
+| AI for acoustic emission | *Introduction to Artificial Intelligence for Acoustic Emission-Based Mechanical Systems Monitoring*, a module of the MSc course *Opto-Acoustic Techniques for Dimensional Monitoring and Process Assessment* (Politecnico di Bari, 2026/27): AE fundamentals, FFT and CWT, CNN classification and k-means clustering, with slides and MATLAB labs. **Course material available on request:** contact me on [LinkedIn](https://www.linkedin.com/in/dany-katamba-mpoyi-555531188) or through my [personal page](https://www.dany-katamba.com) with your GitHub username. |
 
 ### Tools
 
